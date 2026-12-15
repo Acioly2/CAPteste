@@ -3,6 +3,7 @@
     <fullName>SVM_Pck_TipoPagamento__c</fullName>
     <label>Tipo de Pagamento</label>
     <required>false</required>
+    <trackHistory>false</trackHistory>
     <type>Picklist</type>
     <valueSet>
         <restricted>true</restricted>
