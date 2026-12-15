@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Contract</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>Contract.SVM_CUR_ValorDoContrato__c</members>
+        <members>Contract.SVM_CUR_ValorConsumidoContrato__c</members>
+        <members>Contract.SVM_PKL_TipoContrato__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
+        <members>Contract.ContractLifecycleManagement</members>
+        <name>RecordType</name>
+    </types>
+    <types>
+        <members>Contract-Contract Layout</members>
+        <name>Layout</name>
+    </types>
+    <types>
+        <members>ContractStatus</members>
+        <name>StandardValueSet</name>
+    </types>
+    <types>
+        <members>Caminho_do_Contrato</members>
+        <name>PathAssistant</name>
+    </types>
+    <types>
+        <members>SVM - Vendedor</members>
+        <members>Admin</members>
+        <name>Profile</name>
+    </types>
+    <version>68.0</version>
+</Package>
